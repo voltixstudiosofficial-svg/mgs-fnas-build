@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <title>Dirt Dogs</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<script>var DD_CDN={"desktop": ["https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@2548edf41d85684c04416871bf4b255b9107ebcd/g/"], "mobile": ["https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@d993e7d0ce63bbd8dd81e9332afbd39088b3bbf6/g/"]}, DD_ART="https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@2548edf41d85684c04416871bf4b255b9107ebcd/g/";</script>
+<script>var DD_CDN={"desktop": ["https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@6691e6e2ca670082659de2cf6baa5ae374f50cb0/g/"], "mobile": ["https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@a3bbd5dd667e6a129879ea3fb418e823bdae7b60/g/"]}, DD_ART="https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@6691e6e2ca670082659de2cf6baa5ae374f50cb0/g/";</script>
 <style>
-@font-face { font-family: "DD Saira"; font-weight: 700; font-display: block; src: url(https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@2548edf41d85684c04416871bf4b255b9107ebcd/g/saira-Bold.woff2) format("woff2"); }
-@font-face { font-family: "DD Saira"; font-weight: 500; font-display: block; src: url(https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@2548edf41d85684c04416871bf4b255b9107ebcd/g/saira-Medium.woff2) format("woff2"); }
+@font-face { font-family: "DD Saira"; font-weight: 700; font-display: block; src: url(https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@6691e6e2ca670082659de2cf6baa5ae374f50cb0/g/saira-Bold.woff2) format("woff2"); }
+@font-face { font-family: "DD Saira"; font-weight: 500; font-display: block; src: url(https://cdn.jsdelivr.net/gh/voltixstudiosofficial-svg/mgs-fnas-build@6691e6e2ca670082659de2cf6baa5ae374f50cb0/g/saira-Medium.woff2) format("woff2"); }
 /* Days Gone-style loading screen: the key art full-bleed, logo top left, and bottom left a big LOADING, the MB count and a glass
    tube that fills with purple liquid. One dark look, like the game's menus (black + purple). */
 :root { color-scheme: dark; --void: #050407; --ink: #f1ecff; --dim: #a79fbd; --purple: #a974ff; --deep: #5a22c9; --bad: #ff6a5a; }
@@ -205,7 +205,7 @@ body { margin: 0; background: var(--void); color: var(--ink); overflow: hidden; 
 </script>
 <script>
 (function () {
-  var M = {"product":"Dirt Dogs","company":"Midnight Grid Studios","version":"1.0","mode":"fetch","sets":[{"name":"code","id":"w","type":"application/wasm","size":69443736,"parts":[14680064,2164811],"kind":"desktop"},{"name":"code","id":"v","type":"application/wasm","size":69443736,"parts":[14680064,2164811],"kind":"mobile"},{"name":"data","id":"d","type":"application/octet-stream","size":46049227,"parts":[14680064,14680064,4431349],"kind":"desktop"},{"name":"data","id":"m","type":"application/octet-stream","size":46049227,"parts":[14680064,14680064,4431359],"kind":"mobile"}],"x":1922891841,"b":1922891841};
+  var M = {"product":"Dirt Dogs","company":"Midnight Grid Studios","version":"1.0","mode":"fetch","sets":[{"name":"code","id":"w","type":"application/wasm","size":61550543,"parts":[14680064,658894],"kind":"desktop"},{"name":"code","id":"v","type":"application/wasm","size":61550543,"parts":[14680064,658894],"kind":"mobile"},{"name":"data","id":"d","type":"application/octet-stream","size":43823912,"parts":[14680064,14680064,3840960],"kind":"desktop"},{"name":"data","id":"m","type":"application/octet-stream","size":43823912,"parts":[14680064,14680064,3840950],"kind":"mobile"}],"x":2090482315,"b":2090482315};
   var canvas = document.getElementById('unity-canvas'), wait = document.getElementById('wait'), say = document.getElementById('say'), mb = document.getElementById('mb'),
       tip = document.getElementById('tip'), bad = document.getElementById('bad'), again = document.getElementById('again'), tubeC = document.getElementById('tube');
   wait.style.backgroundImage = 'url(' + DD_ART + 'loading.jpg)'; document.getElementById('logo').src = DD_ART + 'logo.webp';
@@ -305,7 +305,7 @@ body { margin: 0; background: var(--void); color: var(--ink); overflow: hidden; 
     await new Promise(function (ok) { if (window.fnasIntro !== 0) return ok(); var tt = setInterval(function () { if (window.fnasIntro !== 0) { clearInterval(tt); ok(); } }, 50); setTimeout(function () { clearInterval(tt); ok(); }, 10000); });
     setWord('Starting'); tube.set(0.9); tube.creep(0.97, 8);   // (keeps flowing gently while the game starts up)
     var config = { frameworkUrl: frameworkUrl, streamingAssetsUrl: G + 'StreamingAssets', companyName: M.company || 'Midnight Grid Studios', productName: M.product, productVersion: M.version || '1.0',
-      devicePixelRatio: Math.min(window.devicePixelRatio || 1, mobile ? 1.5 : 1.75), matchWebGLToCanvasSize: true,
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, mobile ? 1.0 : 1.75), matchWebGLToCanvasSize: true,
       showBanner: function (msg, type) { if (type === 'error') fail(msg); else if (window.console) console.warn(msg); } };
     var real = window.fetch.bind(window); names = { 'g/whole.data': files.data, 'g/whole.wasm': files.code };
     window.fetch = function (input, init) {
